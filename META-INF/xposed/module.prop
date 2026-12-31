@@ -1,0 +1,5 @@
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+autoHotReload=false
+description=HyperMiemie iOS27 launch tilt v1.0 (HyperChanger AGPL-3.0 derivative, launch tilt only)

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Material style: white ground, four-colour accents,
+     rounded geometric sheep + tilt arc. Safe zone ~18-90 of 108. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- tilt arc: four Google-colour segments under the sheep -->
+    <path android:strokeColor="#4285F4" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M26,82 Q38,90 54,90"/>
+    <path android:strokeColor="#EA4335" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M58,90 Q74,89 82,82"/>
+    <!-- ears: red / yellow rounded geometry -->
+    <path android:fillColor="#EA4335"
+        android:pathData="M38,52 m-10,0 a10,7 0 1,0 20,0 a10,7 0 1,0 -20,0"/>
+    <path android:fillColor="#FBBC04"
+        android:pathData="M70,52 m-10,0 a10,7 0 1,0 20,0 a10,7 0 1,0 -20,0"/>
+    <!-- wool: overlapping light-blue circles (Material cloud) -->
+    <path android:fillColor="#E8F0FE"
+        android:pathData="M54,34 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0"/>
+    <path android:fillColor="#E8F0FE"
+        android:pathData="M39,43 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <path android:fillColor="#E8F0FE"
+        android:pathData="M69,43 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <path android:fillColor="#D2E3FC"
+        android:pathData="M54,27 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"/>
+    <!-- face: warm rounded oval -->
+    <path android:fillColor="#FDE293"
+        android:pathData="M54,60 m-14,0 a14,16 0 1,0 28,0 a14,16 0 1,0 -28,0"/>
+    <!-- eyes / smile: Google grey -->
+    <path android:fillColor="#3C4043"
+        android:pathData="M48,58 m-2.4,0 a2.4,3.4 0 1,0 4.8,0 a2.4,3.4 0 1,0 -4.8,0"/>
+    <path android:fillColor="#3C4043"
+        android:pathData="M60,58 m-2.4,0 a2.4,3.4 0 1,0 4.8,0 a2.4,3.4 0 1,0 -4.8,0"/>
+    <path android:strokeColor="#3C4043" android:strokeWidth="2.4"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M49,67 Q54,71 59,67"/>
+    <!-- four-colour dots: green / blue cheeks -->
+    <path android:fillColor="#34A853"
+        android:pathData="M43,66 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+    <path android:fillColor="#4285F4"
+        android:pathData="M65,66 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+</vector>
