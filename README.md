@@ -2,6 +2,10 @@
 
 咩咩倾斜动画：为 Xiaomi HyperOS 4 桌面带来 iOS 风格的应用开合倾斜动画的 LSPosed 模块（原生 SurfaceFlinger SFAnimation 倾斜层）。
 
+## 下载
+
+安装包见 [GitHub Release v1.0](https://github.com/kihuheso463-blip/HyperMeimei./releases/tag/v1.0)：`HyperMiemie-v1.0.apk` / `HyperMiemie-v1.0.zip`。更新日志见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 功能
 
 - 应用打开/关闭时窗口 3D 透视倾斜（`setSurfaceRotation` 逐帧倾斜包络）

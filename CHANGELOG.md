@@ -2,6 +2,8 @@
 
 ## HyperMiemie V1.0（2027-01-01）
 
+- 安装包：见 GitHub Release `v1.0`（HyperMiemie-v1.0.apk / .zip），仓库 `release/` 内附 Base64 备份与校验值
+
 首个正式版。项目名定为 **HyperMiemie**（versionName 1.0 / versionCode 100）。
 
 - 主题三选项：跟随系统 / 浅色 / 深色（持久化，切换即时生效）
